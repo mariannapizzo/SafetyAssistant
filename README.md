@@ -1,12 +1,15 @@
 # SafetyAssistant
 
+## Authors 
+Marianna Pizzo, Virginia Malini
+
 ## Overview
 
 SafetyAssistant is a wearable prototype designed for the non-invasive daily monitoring of vital signs in elderly and at-risk individuals.
 
 The system continuously monitors heart rate, body temperature, and user activity, while also providing fall detection and emergency assistance capabilities. In case of abnormal physiological parameters, a detected fall, or a manual emergency request, the device automatically notifies caregivers and healthcare professionals via Wi-Fi.
 
-The project was developed as part of a Master's degree course and was inspired by the **ALCOTRA Pro-Sol** initiative, a collaboration between the University of Genoa, Regione Liguria, and ASL1 Imperiese, aimed at improving remote healthcare assistance and quality of life for elderly people.
+The project was developed as part of a Bioengineering Master's degree course in academic year 2019-2020, Motor Control and Human Performance Assessment held by Prof. Vittorio Sanguineti, and was inspired by the **ALCOTRA Pro-Sol** initiative, a collaboration between the University of Genoa, Regione Liguria, and ASL1 Imperiese, aimed at improving remote healthcare assistance and quality of life for elderly people.
 
 ## Features
 
